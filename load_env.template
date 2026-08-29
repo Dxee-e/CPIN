@@ -1,0 +1,23 @@
+# project path
+export PROJECT_HOME=$(pwd)
+
+# cuda and compile
+export CUDA_HOME=/usr/local/cuda-12.8
+export PATH=$CUDA_HOME/bin:$PATH
+export LD_LIBRARY_PATH=$CUDA_HOME/lib64:$LD_LIBRARY_PATH
+export NVCC="$CUDA_HOME/bin/nvcc"
+export TORCH_CUDA_ARCH_LIST="89"
+export MAX_JOBS=6
+
+# python env
+source ./.venv/bin/activate
+
+# logger
+export LOG_LEVEL=INFO
+
+# huggingface
+export HF_ENDPOINT="https://hf-mirror.com"
+export HF_HOME="$HOME/.cache/huggingface"
+
+# torch compile cache
+export TORCHINDUCTOR_CACHE_DIR="$HOME/.cache/torch/inductor"

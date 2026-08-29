@@ -1,0 +1,15 @@
+config:
+  job_name: "pn"
+  seed: 42
+  epochs: 20
+  device: "cuda:0"
+  batch_size: 1
+
+  results_dir: "results/random"
+
+  llm_name: "mistralai/Mistral-7B-Instruct-v0.3"
+
+  dataset_name: "euclaise/writingprompts"
+
+  pn_config:
+    entangled_base: 256

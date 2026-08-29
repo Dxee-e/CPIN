@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+.pkgs/
+
+# Data and results
+results/
+logs/
+data_stats/
+entropy_results/
+figs/
+__past_results/
+paper/
+
+# Large files
+*.pkl
+*.pth
+*.npz
+*.pdf
+*.png
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+load_env

@@ -1,0 +1,15 @@
+config:
+  job_name: "pn"
+  seed: 42
+  epochs: 20
+  device: "cuda:0"
+  batch_size: 1
+
+  results_dir: "results/noncausal"
+
+  llm_name: "Qwen/Qwen2.5-7B-Instruct"
+
+  dataset_name: "abisee/cnn_dailymail"
+
+  pn_config:
+    entangled_base: 256

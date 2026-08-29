@@ -1,0 +1,16 @@
+config:
+  job_name: "pn"
+  seed: 42
+  epochs: 20
+  device: "cuda:0"
+  batch_size: 8
+
+  results_dir: "results/basic"
+
+  llm_name: "meta-llama/Llama-3.1-8B-Instruct"
+
+  dataset_name: "fancyzhx/ag_news"
+
+  pn_config:
+    n_heads: 32
+    entangled_base: 256

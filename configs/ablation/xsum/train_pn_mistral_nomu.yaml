@@ -1,0 +1,17 @@
+config:
+  job_name: "no_mu"
+  seed: 42
+  epochs: 20
+  device: "cuda:0"
+  batch_size: 1
+
+  results_dir: "results/ablation"
+
+  llm_name: "mistralai/Mistral-7B-Instruct-v0.3"
+
+  dataset_name: "EdinburghNLP/xsum"
+
+  pn_config:
+    n_heads: 32
+    entangled_base: 256
+    disable_mu: True
